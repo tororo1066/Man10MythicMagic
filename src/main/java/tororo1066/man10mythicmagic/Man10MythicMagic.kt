@@ -204,7 +204,8 @@ class Man10MythicMagic : SJavaPlugin(), Listener {
             "SETROTATIONPLUS" to SetRotation::class.java,
             "SUMMONPLUS" to SummonPlusMechanic::class.java,
             "RADIUSCOMMAND" to RadiusCommandExecute::class.java,
-            "SELFTELEPORT" to SelfTeleport::class.java
+            "SELFTELEPORT" to SelfTeleport::class.java,
+            "INHERITTHREAT" to InheritThreat::class.java
         )
         if (foundMagic) {
             e.registerMechanic(
