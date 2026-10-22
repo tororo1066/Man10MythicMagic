@@ -6,7 +6,6 @@ import io.lumine.mythic.api.skills.SkillMetadata
 import io.lumine.mythic.api.skills.SkillResult
 import io.lumine.mythic.api.skills.placeholders.PlaceholderFloat
 import io.lumine.mythic.core.skills.SkillMechanic
-import org.bukkit.Bukkit
 import tororo1066.man10mythicmagic.Man10MythicMagic
 import java.io.File
 
