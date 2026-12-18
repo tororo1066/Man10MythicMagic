@@ -7,6 +7,7 @@ import com.elmakers.mine.bukkit.api.spell.SpellResult
 import io.papermc.paper.entity.TeleportFlag
 import org.bukkit.Bukkit
 import org.bukkit.FluidCollisionMode
+import org.bukkit.GameMode
 import org.bukkit.Location
 import org.bukkit.Particle
 import org.bukkit.configuration.ConfigurationSection
@@ -116,6 +117,7 @@ class TeleportAndEffect : CompoundAction() {
 
         if (radius == 0.0)return SpellResult.CAST
         loc.getNearbyLivingEntities(radius, yRadius, radius).forEach {
+            if(it is Player&&it.gameMode== GameMode.SPECTATOR)return@forEach
             if (!damagedEntities.contains(it.uniqueId) && context.entity!!.uniqueId != it.uniqueId && (hitCount == -1 || currentHitCount < hitCount)) {
                 currentHitCount++
                 createActionContext(context,context.entity,context.location,it,it.location)
